@@ -42,7 +42,7 @@ make
 This project is for educational purposes.
 
 ## Credits
-Developed by [Your Name].
+Developed by Maruf.
 
 ---
 Feel free to contribute or modify for your needs.
